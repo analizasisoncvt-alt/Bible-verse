@@ -1,0 +1,36 @@
+/* Default Look (Simple lang) */
+body {
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.5s;
+}
+
+.button-container {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#verse-container {
+    padding: 20px;
+    border-radius: 10px;
+    transition: all 0.5s ease;
+}
+
+/* --- ITO ANG BIBLICAL DESIGN CLASS --- */
+.biblical-style {
+    background-color: #fefbe9; /* Cream Parchment */
+    border: 5px double #8d6e63; /* Brown Double Border */
+    color: #3e2723; /* Dark Brown Text */
+    font-family: 'Georgia', serif;
+    text-align: center;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+}
+
+.biblical-style h2 {
+    font-style: italic;
+    color: #5d4037;
+}
